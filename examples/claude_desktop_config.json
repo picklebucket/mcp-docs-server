@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "company-docs": {
+      "command": "/ABSOLUTE/PATH/TO/mcp-docs-server/.venv/bin/docs-mcp",
+      "args": ["--docs-dir", "/ABSOLUTE/PATH/TO/mcp-docs-server/docs"]
+    }
+  }
+}

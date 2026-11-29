@@ -1,0 +1,20 @@
+Northwind Labs Engineering FAQ
+
+How do I get access to production logs?
+Request the "prod-readonly" role in Okta. Approval comes from your manager and usually
+takes less than a day. Logs are searchable in Grafana Loki for 30 days.
+
+Can I use my personal laptop for work?
+No. Only company-managed devices may access source code or customer data. See the
+Information Security Policy section on device security.
+
+How often do we release?
+Continuously. Every merge to main is deployed to production by the release pipeline,
+typically within 20 minutes, behind feature flags where needed.
+
+Where are architecture decisions recorded?
+In the "adr" folder of each repository, using the Architecture Decision Record format.
+
+How do I rotate an API key?
+Follow the key rotation rules in the Information Security Policy. Production keys are
+rotated every 90 days through the secrets manager, never by editing config files.

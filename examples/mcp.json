@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "company-docs": {
+      "type": "stdio",
+      "command": "/ABSOLUTE/PATH/TO/mcp-docs-server/.venv/bin/docs-mcp",
+      "args": ["--docs-dir", "/ABSOLUTE/PATH/TO/mcp-docs-server/docs"],
+      "env": { "DOCS_MAX_CHARS": "8000" }
+    }
+  }
+}
